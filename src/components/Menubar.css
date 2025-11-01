@@ -1,0 +1,19 @@
+.menubar-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 10px 20px;
+}
+
+.category {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+
+  .select {
+    width: 75px;
+    height: 30px;
+  }
+}

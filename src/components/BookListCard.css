@@ -1,0 +1,70 @@
+.bookCard {
+  position: relative;
+  flex-direction: column;
+  border: solid 2px rgb(149, 149, 149);
+  padding: 0;
+  width: 200px;
+  height: 300px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 9px;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.on-loan-badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: rgb(33, 197, 197);
+  color: white;
+  text-align: center;
+  padding: 7px 0;
+  font-size: 12px;
+  font-weight: bold;
+  z-index: 10;
+  height: 30px;
+}
+.bookCard.selected {
+  border-color: tomato;
+}
+
+.bookImage {
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.bookCard img {
+  width: 100%;
+  height: auto;
+  max-height: 250px;
+  object-fit: cover;
+  margin-bottom: 0;
+  display: block;
+}
+
+.bookTitle {
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  color: rgb(15, 52, 79);
+  margin: 2px auto;
+}
+
+.bookAuthor {
+  position: relative;
+  display: flex;
+  align-items: flex-start; /* place content at the top of this container */
+  justify-content: center; /* center horizontally */
+}
+
+.bookAuthor span {
+  display: block;
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(15, 52, 79);
+}
